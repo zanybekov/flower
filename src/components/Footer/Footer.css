@@ -1,0 +1,67 @@
+.footer {
+  background-color: #f9f9f9;
+  padding: 40px 20px;
+  text-align: center;
+  font-family: 'Arial', sans-serif;
+  color: #333;
+  border-top: 1px solid #eee;
+}
+
+.footer h2 {
+  color: #e94f72;
+  font-size: 24px;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+.footer p {
+  max-width: 800px;
+  margin: 0 auto 30px;
+  font-size: 15px;
+  line-height: 1.6;
+  color: #555;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.social-icons a {
+  text-decoration: none;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: bold;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+  display: inline-block;
+}
+
+.social-icons a.facebook {
+  background-color: #3b5998;
+}
+
+.social-icons a.twitter {
+  background-color: #1da1f2;
+}
+
+.social-icons a.google {
+  background-color: #db4437;
+}
+
+.social-icons a.github {
+  background-color: #333;
+}
+
+.social-icons a.linkedin {
+  background-color: #0077b5;
+}
+
+.social-icons a:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}

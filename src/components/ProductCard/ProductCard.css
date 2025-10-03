@@ -1,0 +1,7 @@
+.buttons {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+    position: relative;
+  bottom: 60px;
+}

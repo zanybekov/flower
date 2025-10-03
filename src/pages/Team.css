@@ -1,0 +1,74 @@
+.team-page {
+  max-width: 1200px;
+  margin: 50px auto;
+  padding: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+  text-align: center;
+}
+
+.team-page h2 {
+  font-size: 2.5rem;
+  color: #b21f66;
+  margin-bottom: 10px;
+}
+
+.team-description {
+  font-size: 1.1rem;
+  margin-bottom: 50px;
+  color: #555;
+}
+
+/* Сетка карточек */
+.team-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+/* Карточка */
+.team-card {
+  background: #fffdfc;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.team-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+}
+
+/* Фото */
+.team-photo img {
+  width: 100%;
+  border-bottom: 2px solid #ff66b2;
+  transition: transform 0.4s ease;
+}
+
+.team-photo img:hover {
+  transform: scale(1.05);
+}
+
+/* Информация */
+.team-info {
+  padding: 20px;
+  text-align: left;
+}
+
+.team-info h3 {
+  font-size: 1.4rem;
+  color: #b21f66;
+  margin-bottom: 10px;
+}
+
+.team-info p {
+  font-size: 1rem;
+  margin: 5px 0;
+  color: #555;
+}
+
+.team-info b {
+  color: #ff3385;
+}

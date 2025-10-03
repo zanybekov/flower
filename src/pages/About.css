@@ -1,0 +1,143 @@
+.container {
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+  color: #333;
+  background: #fff;
+  padding: 20px;
+}
+
+.h1h2 {
+  color: #84c441;
+  font-weight: 700;
+}
+
+.h1 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.h2 {
+  font-size: 22px;
+  margin-top: 30px;
+}
+
+.p {
+  margin: 12px 0;
+}
+
+.ul {
+  margin: 15px 0 20px 20px;
+}
+
+.li {
+  margin-bottom: 8px;
+}
+
+.strong {
+  font-weight: 700;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  padding: 40px;
+  background-color: #e3e3e3;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  color: #555;
+  border-top: 1px solid #ccc;
+}
+
+.footer-left {
+  max-width: 300px;
+  flex-shrink: 0;
+}
+
+.footer-left h3 {
+  font-weight: bold;
+  color: #666;
+  margin-bottom: 15px;
+}
+
+.footer-left p {
+  margin-bottom: 12px;
+  line-height: 1.5;
+}
+
+.footer-left img.footer-image {
+  margin-top: 15px;
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.footer-right {
+  display: flex;
+  flex-grow: 1;
+  justify-content: space-between;
+  margin-left: 40px;
+}
+
+.footer-column {
+  max-width: 130px;
+}
+
+.footer-column h4 {
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 15px;
+  border-left: 5px solid #ff6a00;
+  padding-left: 8px;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+
+.footer-column ul li {
+  margin-bottom: 10px;
+  cursor: pointer;
+  color: #444;
+}
+
+.footer-socials {
+  max-width: 120px;
+  text-align: center;
+}
+
+.footer-socials h4 {
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 15px;
+  border-left: 5px solid #ff6a00;
+  padding-left: 8px;
+}
+
+.footer-socials .social-icon {
+  display: inline-block;
+  background-color: #333;
+  color: white;
+  width: 35px;
+  height: 35px;
+  line-height: 35px;
+  text-align: center;
+  border-radius: 50%;
+  margin: 0 5px;
+  font-weight: bold;
+  font-size: 18px;
+  text-decoration: none;
+  transition: background-color 0.3s;
+}
+
+.footer-socials .social-icon:hover {
+  background-color: #ff6a00;
+}
+.footer-image {
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  margin-top: 10px;
+  border-radius: 5px;
+}

@@ -1,0 +1,67 @@
+.catalog-text {
+  text-align: center;
+  font-size: 2.5rem;
+  margin: 40px 0 20px;
+  color: #222;
+  font-family: 'Segoe UI', sans-serif;
+}
+.cards-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: space-between;
+  margin: 30px;
+}
+.card {
+  padding: 10px;
+  width: 333px;
+  height: 500px;
+  border: 1px inset black;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 10px;
+}
+.card img {
+  width: 220px;
+  height: 230px;
+  object-fit: contain;
+}
+.card h1 {
+  font-size: 30px;
+}
+.card span {
+  font-size: 22px;
+  font-weight: 600;
+  color: red;
+}
+.card button {
+  width: 120px;
+  height: 40px;
+  border-radius: 10px;
+  background: linear-gradient(to right, rgb(221, 255, 84), rgb(255, 86, 86));
+  border: none;
+}
+a {
+  text-decoration: none;
+  color: black;
+}
+body.dark-theme {
+  background-color: #121212;
+}
+body.dark-theme h1 {
+  color: #f1f1f1;
+}
+body.dark-theme .card {
+  background-color: #1e1e1e;
+  border-color: #444;
+  color: #f0f0f0;
+}
+body.dark-theme .card button {
+  background-color: #333;
+  color: #fff;
+  border: 1px solid #555;
+  
+}

@@ -1,0 +1,86 @@
+.flower-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+  background: #fafafa;
+  min-height: 100vh;
+}
+
+.flower-card {
+  display: flex;
+  flex-direction: row;
+  gap: 40px;
+  max-width: 1000px;
+  background: #fff;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+
+.flower-image img {
+  width: 350px;
+  height: auto;
+  border-radius: 12px;
+  object-fit: cover;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.flower-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.flower-title {
+  font-size: 2rem;
+  color: #222;
+  margin-bottom: 10px;
+}
+
+.flower-desc,
+.flower-price,
+.flower-type,
+.flower-care {
+  font-size: 1rem;
+  color: #444;
+  line-height: 1.5;
+}
+
+.flower-price {
+  font-size: 1.2rem;
+  color: #e63946;
+  font-weight: bold;
+}
+
+.flower-btn {
+  padding: 12px 20px;
+  margin-top: 10px;
+  background: #4caf50;
+  color: white;
+  font-size: 1rem;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.flower-btn:hover {
+  background: #43a047;
+  transform: scale(1.05);
+}
+
+.back-link {
+  margin-top: 15px;
+  display: inline-block;
+  text-decoration: none;
+  color: #2196f3;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+
+.back-link:hover {
+  color: #1565c0;
+  text-decoration: underline;
+}
